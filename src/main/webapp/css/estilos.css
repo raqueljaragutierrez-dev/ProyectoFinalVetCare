@@ -1,0 +1,29 @@
+/* Botones principales de VetCare */
+.btn-vetcare {
+    background-color: #0B2545;
+    color: #FFFFFF;
+    border: 2px solid #0B2545;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn-vetcare:hover {
+    background-color: #35C5C5;
+    border-color: #35C5C5;
+    color: #FFFFFF;
+}
+
+/* Botones secundarios de VetCare */
+.btn-outline-vetcare {
+    background-color: #FFFFFF;
+    color: #0B2545;
+    border: 2px solid #35C5C5;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn-outline-vetcare:hover {
+    background-color: #35C5C5;
+    color: #FFFFFF;
+}
+
