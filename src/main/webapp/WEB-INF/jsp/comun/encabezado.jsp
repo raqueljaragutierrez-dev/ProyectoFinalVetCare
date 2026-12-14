@@ -8,8 +8,16 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>VetCare</title>
+        <!-- TIPOGRAFIAS DE GOOGLE FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap"
+              rel="stylesheet">
         <link rel="stylesheet"
               href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+        <!-- BIBLIOTECA DE ICONOS DE BOOTSTRAP -->
+        <link rel="stylesheet"
+              href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
         <link rel="stylesheet"
               href="${pageContext.request.contextPath}/css/estilos.css">
     </head>
@@ -33,8 +41,80 @@
                     <li class="nav-item">
                         <a class="nav-link"href="${pageContext.request.contextPath}/servicios">Servicios</a>
                     </li>
+                    <%-- OPCIONES EXCLUSIVAS DEL VETERINARIO --%>
+                    <c:if test="${sessionScope.usuario.idRol == 2}">
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/agenda-veterinario">
+                                Agenda
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/notificaciones">
+                                Notificaciones
+                            </a>
+                        </li>
+                    </c:if>
+                    <%-- OPCIONES EXCLUSIVAS DEL CLIENTE --%>
+                    <c:if test="${sessionScope.usuario.idRol == 3}">
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/mis-mascotas">
+                                Mis mascotas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/mis-citas">
+                                Mis citas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/notificaciones">
+                                Notificaciones
+                            </a>
+                        </li>
+                    </c:if>
+                    <%-- Opciones exclusivas del administrador --%>
+                    <c:if test="${sessionScope.usuario.idRol == 1}">
+                        <li class="nav-item">
+                            <a class="nav-link"href="${pageContext.request.contextPath}/admin/servicios">
+                                Administrar servicios
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="${pageContext.request.contextPath}/categorias">
+                                Categorías
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/admin/usuarios">
+                                Administrar usuarios
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/admin/historial">
+                                Historial de acciones
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/admin/disponibilidad">
+                                Horario de Veterinarios
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="${pageContext.request.contextPath}/admin/reportes">
+                                Reportes
+                            </a>
+                        </li>
+                    </c:if>
                 </ul>
-
                 <ul class="navbar-nav align-items-lg-center">
                     <c:choose>
                         <%-- Opciones para usuarios que iniciaron sesión --%>
@@ -66,13 +146,9 @@
                                 </a>
                             </li>
                         </c:otherwise>
-
                     </c:choose>
-
                 </ul>
-
             </div>
         </nav>
-
         <main class="container">
 

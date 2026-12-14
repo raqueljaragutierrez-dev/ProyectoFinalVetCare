@@ -1,12 +1,15 @@
-
 package com.vetCare.model;
+
 import java.math.BigDecimal;
 
 public class DetalleCita {
+
     private int idDetalle;
     private int idCita;
     private int idServicio;
+    private String nombreServicio;
     private int cantidad;
+
     private BigDecimal precioUnitario;
     private int duracionMinutos;
 
@@ -34,6 +37,14 @@ public class DetalleCita {
         this.idServicio = idServicio;
     }
 
+    public String getNombreServicio() {
+        return nombreServicio;
+    }
+
+    public void setNombreServicio(String nombreServicio) {
+        this.nombreServicio = nombreServicio;
+    }
+
     public int getCantidad() {
         return cantidad;
     }
@@ -58,7 +69,4 @@ public class DetalleCita {
         this.duracionMinutos = duracionMinutos;
     }
 
-  
-    
-    
 }

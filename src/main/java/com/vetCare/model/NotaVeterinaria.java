@@ -7,7 +7,7 @@ public class NotaVeterinaria {
     private int idCita;
     private int idVeterinario;
     private String motivoConsulta;
-    private String dianostico;
+    private String diagnostico;
     private String tratamiento;
     private String observaciones;
     private LocalDateTime fechaRegistro;
@@ -44,12 +44,12 @@ public class NotaVeterinaria {
         this.motivoConsulta = motivoConsulta;
     }
 
-    public String getDianostico() {
-        return dianostico;
+    public String getDiagnostico() {
+        return diagnostico;
     }
 
-    public void setDianostico(String dianostico) {
-        this.dianostico = dianostico;
+    public void setDiagnostico(String diagnostico) {
+        this.diagnostico = diagnostico;
     }
 
     public String getTratamiento() {
@@ -75,6 +75,4 @@ public class NotaVeterinaria {
     public void setFechaRegistro(LocalDateTime fechaRegistro) {
         this.fechaRegistro = fechaRegistro;
     }
-    
-    
 }

@@ -1,29 +1,96 @@
-/* Botones principales de VetCare */
+/* PALETA DE COLORES DE VETCARE */
+:root {
+    --vetcare-azul: #0B2545;
+    --vetcare-turquesa: #35C5C5;
+    --vetcare-blanco: #FFFFFF;
+    --vetcare-gris-claro: #F2F6FA;
+    --vetcare-gris-oscuro: #263238;
+    --vetcare-rojo: #D9534F;
+}
+
+/* ESTILOS GENERALES */
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    color: var(--vetcare-gris-oscuro);
+}
+
+body.bg-light {
+    background-color: var(--vetcare-gris-claro) !important;
+}
+
+/* TITULOS */
+h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--vetcare-azul);
+}
+
+h2 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--vetcare-azul);
+}
+
+h3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--vetcare-azul);
+}
+
+/* ETIQUETAS Y BOTONES */
+.form-label,
+.btn {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* TEXTO AUXILIAR */
+.text-muted {
+    font-size: 12px;
+}
+
+/* BOTONES PRINCIPALES DE VETCARE */
 .btn-vetcare {
-    background-color: #0B2545;
-    color: #FFFFFF;
-    border: 2px solid #0B2545;
+    background-color: var(--vetcare-azul);
+    color: var(--vetcare-blanco);
+    border: 2px solid var(--vetcare-azul);
     border-radius: 12px;
     transition: 0.3s;
 }
 
 .btn-vetcare:hover {
-    background-color: #35C5C5;
-    border-color: #35C5C5;
-    color: #FFFFFF;
+    background-color: var(--vetcare-turquesa);
+    border-color: var(--vetcare-turquesa);
+    color: var(--vetcare-blanco);
 }
 
-/* Botones secundarios de VetCare */
+/* BOTONES SECUNDARIOS DE VETCARE */
 .btn-outline-vetcare {
-    background-color: #FFFFFF;
-    color: #0B2545;
-    border: 2px solid #35C5C5;
+    background-color: var(--vetcare-blanco);
+    color: var(--vetcare-azul);
+    border: 2px solid var(--vetcare-turquesa);
     border-radius: 12px;
     transition: 0.3s;
 }
 
 .btn-outline-vetcare:hover {
-    background-color: #35C5C5;
-    color: #FFFFFF;
+    background-color: var(--vetcare-turquesa);
+    color: var(--vetcare-blanco);
+}
+
+/* MENSAJES Y ACCIONES DE ERROR */
+.alert-danger {
+    color: var(--vetcare-rojo);
+    border-color: var(--vetcare-rojo);
+}
+
+.btn-danger {
+    background-color: var(--vetcare-rojo);
+    border-color: var(--vetcare-rojo);
 }
 

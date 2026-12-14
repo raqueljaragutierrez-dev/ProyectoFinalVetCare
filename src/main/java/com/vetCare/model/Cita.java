@@ -1,11 +1,12 @@
-
 package com.vetCare.model;
+
 import java.time.LocalDate;
 import java.time.LocalTime;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 public class Cita {
+
     private int idCita;
     private String codigoCita;
     private int idMascota;
@@ -15,7 +16,10 @@ public class Cita {
     private LocalTime horaFin;
     private BigDecimal total;
     private String estado;
-    private LocalDateTime fechasolicitud;
+    private LocalDateTime fechaSolicitud;
+    private String nombreMascota;
+    private String nombreVeterinario;
+    private String nombreCliente;
 
     public int getIdCita() {
         return idCita;
@@ -89,13 +93,36 @@ public class Cita {
         this.estado = estado;
     }
 
-    public LocalDateTime getFechasolicitud() {
-        return fechasolicitud;
+    public LocalDateTime getFechaSolicitud() {
+        return fechaSolicitud;
     }
 
-    public void setFechasolicitud(LocalDateTime fechasolicitud) {
-        this.fechasolicitud = fechasolicitud;
+    public void setFechaSolicitud(LocalDateTime fechasolicitud) {
+        this.fechaSolicitud = fechasolicitud;
     }
-    
-    
+
+    public String getNombreMascota() {
+        return nombreMascota;
+    }
+
+    public void setNombreMascota(String nombreMascota) {
+        this.nombreMascota = nombreMascota;
+    }
+
+    public String getNombreVeterinario() {
+        return nombreVeterinario;
+    }
+
+    public void setNombreVeterinario(String nombreVeterinario) {
+        this.nombreVeterinario = nombreVeterinario;
+    }
+
+    public String getNombreCliente() {
+        return nombreCliente;
+    }
+
+    public void setNombreCliente(String nombreCliente) {
+        this.nombreCliente = nombreCliente;
+    }
+
 }

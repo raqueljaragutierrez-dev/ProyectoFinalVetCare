@@ -1,11 +1,12 @@
-
 package com.vetCare.model;
 
 import java.time.LocalTime;
 
 public class Disponibilidad {
+
     private int idDisponibilidad;
     private int idVeterinario;
+    private String nombreVeterinario;
     private String diaSemana;
     private LocalTime horaInicio;
     private LocalTime horaFin;
@@ -25,6 +26,14 @@ public class Disponibilidad {
 
     public void setIdVeterinario(int idVeterinario) {
         this.idVeterinario = idVeterinario;
+    }
+
+    public String getNombreVeterinario() {
+        return nombreVeterinario;
+    }
+
+    public void setNombreVeterinario(String nombreVeterinario) {
+        this.nombreVeterinario = nombreVeterinario;
     }
 
     public String getDiaSemana() {
@@ -58,5 +67,5 @@ public class Disponibilidad {
     public void setEstado(String estado) {
         this.estado = estado;
     }
-    
+
 }

@@ -57,6 +57,4 @@ public class Notificacion {
     public void setFechaCreacion(LocalDateTime fechaCreacion) {
         this.fechaCreacion = fechaCreacion;
     }
-    
-    
 }
